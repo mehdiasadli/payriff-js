@@ -1,0 +1,40 @@
+{
+  "name": "payriff-js",
+  "version": "1.0.0",
+  "description": "JS/TS SDK for Payriff Payment Gateway",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check --write ."
+  },
+  "keywords": [
+    "payriff",
+    "payment",
+    "sdk",
+    "typescript",
+    "javascript"
+  ],
+  "author": "Mehdi Asadli <asadlimehdi25@gmail.com>",
+  "license": "ISC",
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.8",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  },
+  "dependencies": {
+    "zod": "^4.1.13"
+  }
+}
